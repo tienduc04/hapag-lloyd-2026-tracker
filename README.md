@@ -6,11 +6,11 @@ Tracks Hapag-Lloyd's 2026 guidance against reported quarterly figures, and forec
 - data/raw: original documents (PDF reports), never edited. The PDFs are not committed; download them from the links below.
 - data/clean: cleaned figures with source and page number
 - src: calculation code
-- memo: the accompanying memo
+- memo: the accompanying memo ([PDF](memo/memo.pdf), [Markdown](memo/memo.md))
 
 ## Quarterly update
 1. Add the new figures to data/clean/inputs.csv with full source and page number.
-2. Rerun the calculations in src.
+2. Rerun the calculations: `python src/guidance_check.py`, then `python src/q4_scenarios.py` (Python 3, no packages needed).
 3. Update the memo.
 
 ## Data notes
