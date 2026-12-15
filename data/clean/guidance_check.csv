@@ -1,0 +1,7 @@
+metric,guidance_date,point,unit,fy_target,actual_9m,q4_needed,q3_actual,q4_needed_vs_q3,q4_needed_vs_q3_pct
+Group EBITDA,2026-11-11,low,USD million,4600,3048,1552,1726,-174,-10.1
+Group EBITDA,2026-11-11,mid,USD million,4800,3048,1752,1726,26,1.5
+Group EBITDA,2026-11-11,high,USD million,5000,3048,1952,1726,226,13.1
+Group EBIT,2026-11-11,low,USD million,2000,1104,896,1085,-189,-17.4
+Group EBIT,2026-11-11,mid,USD million,2200,1104,1096,1085,11,1.0
+Group EBIT,2026-11-11,high,USD million,2400,1104,1296,1085,211,19.4
