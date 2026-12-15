@@ -1,0 +1,10 @@
+# macOS / editor
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+.venv/
+
+# Dữ liệu tạm
+data/tmp/
