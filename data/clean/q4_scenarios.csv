@@ -1,0 +1,7 @@
+metric,scenario,unit,q4_freight_rate_usd_teu,q4,fy2026,guidance_date,guidance_low,guidance_high,vs_guidance,freight_rate_for_low,freight_rate_for_high
+Group EBITDA,Freight rate -10%,USD million,1627,1120,4168,2026-11-11,4600,5000,below,1754,1872
+Group EBITDA,Freight rate flat,USD million,1808,1734,4782,2026-11-11,4600,5000,within,1754,1872
+Group EBITDA,Freight rate +10%,USD million,1989,2349,5397,2026-11-11,4600,5000,above,1754,1872
+Group EBIT,Freight rate -10%,USD million,1627,476,1580,2026-11-11,2000,2400,below,1751,1869
+Group EBIT,Freight rate flat,USD million,1808,1090,2194,2026-11-11,2000,2400,within,1751,1869
+Group EBIT,Freight rate +10%,USD million,1989,1705,2809,2026-11-11,2000,2400,above,1751,1869

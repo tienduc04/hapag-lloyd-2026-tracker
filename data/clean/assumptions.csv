@@ -1,0 +1,9 @@
+assumption,value,unit,source,certainty,reason
+"Q4 average freight rate, base",1808,USD/TEU,"Q3 actual: Quarterly Financial Report 9M 2026, p. 3",low,Spot rates are volatile and move results more than any other input.
+Q4 freight rate range,-10% / 0% / +10%,vs Q3,Own choice,low,"Illustrative range, not a probability statement."
+Q4 transport volume,3400,TTEU,"Rounded from Q3 actual of 3383: Quarterly Financial Report 9M 2026, p. 3",medium,Quarterly volume ranged from 3203 to 3481 in 2026; capacity is limited.
+Liner cost per TEU before depreciation,1492,USD/TEU,"Derived from Investor Report 9M 2026, p. 2: (revenue - EBITDA) / volume",medium,Bunker prices and congestion can move it. Treated as fully variable with volume.
+Liner cost per TEU including depreciation,1675,USD/TEU,"Derived from Investor Report 9M 2026, p. 2: (revenue - EBIT) / volume",medium,"Same as above. Depreciation is mostly fixed, but volume barely changes here."
+Liner other revenue per TEU,178,USD/TEU,"Derived from Investor Report 9M 2026, p. 2: revenue / volume - freight rate",medium,"Mainly demurrage, detention and vessel space compensation (Investor Report 9M 2026, p. 11)."
+Group EBITDA outside Liner,56,USD million,"Derived from Investor Report 9M 2026, p. 2: Group - Liner",high,Small and stable compared with Liner.
+Group EBIT outside Liner,33,USD million,"Derived from Investor Report 9M 2026, p. 2: Group - Liner",high,Small and stable compared with Liner.
