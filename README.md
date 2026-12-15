@@ -16,7 +16,7 @@ Tracks Hapag-Lloyd's 2026 guidance against reported quarterly figures, and forec
 ## Data notes
 - Guidance covers the Group only. Hapag-Lloyd publishes no 2026 figures for the Liner Shipping segment, so those values are blank with a note.
 - "Liner" means the Liner Shipping segment. "Group" also includes Terminal & Infrastructure.
-- Quarterly values are for the single quarter, not year to date.
+- Q1, Q2 and Q3 values are for the single quarter. Rows with period "9M 2026" are year to date.
 - Quarterly revenue, EBITDA and EBIT: EUR values come from the financial reports, USD values from the investor reports.
 - TTEU = thousand TEU.
 
