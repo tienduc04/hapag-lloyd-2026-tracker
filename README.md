@@ -1,17 +1,30 @@
 # Hapag-Lloyd 2026 guidance tracker
 
-Theo dõi mục tiêu 2026 của Hapag-Lloyd so với số liệu quý thực tế, và dự báo cả năm dựa trên các giả định có ghi nguồn.
+Tracks Hapag-Lloyd's 2026 guidance against reported quarterly figures, and forecasts the full year from assumptions with documented sources.
 
-## Cấu trúc
-- data/raw: tài liệu gốc (PDF báo cáo), không chỉnh sửa
-- data/clean: số liệu đã chuẩn hóa, kèm nguồn và số trang
-- src: code tính toán
-- memo: bản memo gửi kèm
+## Structure
+- data/raw: original documents (PDF reports), never edited. The PDFs are not committed; download them from the links below.
+- data/clean: cleaned figures with source and page number
+- src: calculation code
+- memo: the accompanying memo
 
-## Cập nhật mỗi quý
-1. Thêm số liệu mới vào data/clean/inputs.csv, ghi đủ nguồn và số trang.
-2. Chạy lại tính toán trong src.
-3. Cập nhật memo.
+## Quarterly update
+1. Add the new figures to data/clean/inputs.csv with full source and page number.
+2. Rerun the calculations in src.
+3. Update the memo.
 
-## Nguồn
-Báo cáo thường niên và báo cáo quý từ trang nhà đầu tư của Hapag-Lloyd. Không đưa dữ liệu nội bộ hay không công khai vào repo.
+## Data notes
+- Guidance covers the Group only. Hapag-Lloyd publishes no 2026 figures for the Liner Shipping segment, so those values are blank with a note.
+- "Liner" means the Liner Shipping segment. "Group" also includes Terminal & Infrastructure.
+- Quarterly values are for the single quarter, not year to date.
+- Quarterly revenue, EBITDA and EBIT: EUR values come from the financial reports, USD values from the investor reports.
+- TTEU = thousand TEU.
+
+## Sources
+Annual and quarterly reports from Hapag-Lloyd's [investor relations page](https://www.hapag-lloyd.com/en/company/ir/publications/financial-report.html). Do not add internal or non-public data to this repo.
+
+- [Annual Report 2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2025_EN.pdf)
+- Q1 2026: [financial report](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Q1_2026_EN.pdf), [investor report](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_Q1_2026.pdf)
+- H1 2026: [financial report](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_H1_2026_EN.pdf), [investor report](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_H1_2026.pdf)
+- 9M 2026: [financial report](https://www.hapag-lloyd.com/content/dam/website/downloads/pdf/HLAG_9M_2026_EN.pdf), [investor report](https://www.hapag-lloyd.com/content/dam/website/downloads/pdf/HLAG_Investor_Report_9M_2026.pdf)
+- [Ad hoc releases](https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.html)

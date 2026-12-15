@@ -6,5 +6,8 @@
 __pycache__/
 .venv/
 
-# Dữ liệu tạm
+# Temporary data
 data/tmp/
+
+# Source PDFs stay local: copyrighted, download links are in README.md
+data/raw/*.pdf

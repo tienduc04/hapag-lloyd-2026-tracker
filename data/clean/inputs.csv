@@ -1,1 +1,49 @@
-chỉ_số,kỳ,giá_trị,đơn_vị,nguồn,số_trang,ngày_công_bố
+metric,period,value,unit,source,page_number,published_date,note
+Group EBITDA guidance,FY2026,1.1 to 3.1,USD billion,Annual Report 2025,41,2026-03-26,"Initial guidance. Group target, not a Liner Shipping target."
+Group EBITDA guidance,FY2026,0.9 to 2.6,EUR billion,Annual Report 2025,41,2026-03-26,"Initial guidance. Group target, not a Liner Shipping target."
+Group EBIT guidance,FY2026,-1.5 to 0.5,USD billion,Annual Report 2025,41,2026-03-26,"Initial guidance. Group target, not a Liner Shipping target."
+Group EBIT guidance,FY2026,-1.3 to 0.4,EUR billion,Annual Report 2025,41,2026-03-26,"Initial guidance. Group target, not a Liner Shipping target."
+Liner EBITDA guidance,FY2026,,USD billion,Annual Report 2025,41,2026-03-26,No figure published for the segment.
+Liner EBIT guidance,FY2026,,USD billion,Annual Report 2025,41,2026-03-26,No figure published. Text only: a lower operating result is anticipated.
+Liner transport volume guidance,FY2026,,TTEU,Annual Report 2025,41,2026-03-26,No figure published. Text only: volumes assumed to keep increasing.
+Liner average freight rate assumption,FY2026,,USD/TEU,Annual Report 2025,41,2026-03-26,No figure published. Text only: expected to decline.
+Liner unit cost assumption,FY2026,,USD/TEU,Annual Report 2025,41,2026-03-26,"No figure published. Text only: expected to decline, helped by the cost programme and lower bunker prices."
+Exchange rate assumption,FY2026,1.20,USD/EUR,Annual Report 2025,41,2026-03-26,Average rate used for the earnings forecast.
+Group EBITDA guidance,FY2026,2.7 to 3.7,USD billion,Ad hoc release 2026-07-13,,2026-07-13,"Update 1. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-73504611.html"
+Group EBITDA guidance,FY2026,2.3 to 3.2,EUR billion,Ad hoc release 2026-07-13,,2026-07-13,"Update 1. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-73504611.html"
+Group EBIT guidance,FY2026,0.1 to 1.1,USD billion,Ad hoc release 2026-07-13,,2026-07-13,"Update 1. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-73504611.html"
+Group EBIT guidance,FY2026,0.1 to 1.0,EUR billion,Ad hoc release 2026-07-13,,2026-07-13,"Update 1. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-73504611.html"
+Group EBITDA guidance,FY2026,3.9 to 4.4,USD billion,Ad hoc release 2026-09-28,,2026-09-28,"Update 2. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-720888911.html"
+Group EBITDA guidance,FY2026,3.4 to 3.8,EUR billion,Ad hoc release 2026-09-28,,2026-09-28,"Update 2. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-720888911.html"
+Group EBIT guidance,FY2026,1.25 to 1.75,USD billion,Ad hoc release 2026-09-28,,2026-09-28,"Update 2. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-720888911.html"
+Group EBIT guidance,FY2026,1.1 to 1.5,EUR billion,Ad hoc release 2026-09-28,,2026-09-28,"Update 2. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-720888911.html"
+Group EBITDA guidance,FY2026,4.6 to 5.0,USD billion,Ad hoc release 2026-11-11,,2026-11-11,"Update 3. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-1350553111.html"
+Group EBITDA guidance,FY2026,4.0 to 4.4,EUR billion,Ad hoc release 2026-11-11,,2026-11-11,"Update 3. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-1350553111.html"
+Group EBIT guidance,FY2026,2.0 to 2.4,USD billion,Ad hoc release 2026-11-11,,2026-11-11,"Update 3. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-1350553111.html"
+Group EBIT guidance,FY2026,1.7 to 2.1,EUR billion,Ad hoc release 2026-11-11,,2026-11-11,"Update 3. Group target, not a Liner Shipping target. Web release without page numbers; also in Quarterly Financial Report 9M 2026, p. 18. https://www.hapag-lloyd.com/en/company/ir/financial-news/ad-hoc-messages.iry-2026.irid-1350553111.html"
+Liner average freight rate assumption,FY2026,,USD/TEU,Quarterly Financial Report Q1 2026,15,2026-05-13,No figure published. Text only: higher average freight rates expected to offset higher transport costs at least in part.
+Liner average freight rate assumption,FY2026,,USD/TEU,Quarterly Financial Report 9M 2026,17,2026-11-12,No figure published. Text only: a higher average freight rate is the main reason for the improved outlook.
+Liner revenue,Q1 2026,4778,USD million,Investor Report Q1 2026,2,2026-05-13,
+Liner revenue,Q1 2026,4081,EUR million,Quarterly Financial Report Q1 2026,3,2026-05-13,
+Liner EBITDA,Q1 2026,447,USD million,Investor Report Q1 2026,2,2026-05-13,
+Liner EBITDA,Q1 2026,382,EUR million,Quarterly Financial Report Q1 2026,3,2026-05-13,
+Liner EBIT,Q1 2026,-174,USD million,Investor Report Q1 2026,2,2026-05-13,
+Liner EBIT,Q1 2026,-149,EUR million,Quarterly Financial Report Q1 2026,3,2026-05-13,
+Liner transport volume,Q1 2026,3203,TTEU,Quarterly Financial Report Q1 2026,3,2026-05-13,
+Liner average freight rate,Q1 2026,1330,USD/TEU,Quarterly Financial Report Q1 2026,3,2026-05-13,Unit is printed as USD/TTEU in the key figures table; the report text uses USD per TEU.
+Liner revenue,Q2 2026,5682,USD million,Investor Report H1 2026,2,2026-08-13,
+Liner revenue,Q2 2026,4885,EUR million,Half-year Financial Report H1 2026,3,2026-08-13,
+Liner EBITDA,Q2 2026,773,USD million,Investor Report H1 2026,2,2026-08-13,
+Liner EBITDA,Q2 2026,664,EUR million,Half-year Financial Report H1 2026,3,2026-08-13,
+Liner EBIT,Q2 2026,153,USD million,Investor Report H1 2026,2,2026-08-13,
+Liner EBIT,Q2 2026,131,EUR million,Half-year Financial Report H1 2026,3,2026-08-13,
+Liner transport volume,Q2 2026,3481,TTEU,Half-year Financial Report H1 2026,3,2026-08-13,
+Liner average freight rate,Q2 2026,1475,USD/TEU,Half-year Financial Report H1 2026,3,2026-08-13,Unit is printed as USD/TTEU in the key figures table; the report text uses USD per TEU.
+Liner revenue,Q3 2026,6718,USD million,Investor Report 9M 2026,2,2026-11-12,
+Liner revenue,Q3 2026,5825,EUR million,Quarterly Financial Report 9M 2026,3,2026-11-12,
+Liner EBITDA,Q3 2026,1670,USD million,Investor Report 9M 2026,2,2026-11-12,
+Liner EBITDA,Q3 2026,1442,EUR million,Quarterly Financial Report 9M 2026,3,2026-11-12,
+Liner EBIT,Q3 2026,1052,USD million,Investor Report 9M 2026,2,2026-11-12,
+Liner EBIT,Q3 2026,906,EUR million,Quarterly Financial Report 9M 2026,3,2026-11-12,
+Liner transport volume,Q3 2026,3383,TTEU,Quarterly Financial Report 9M 2026,3,2026-11-12,
+Liner average freight rate,Q3 2026,1808,USD/TEU,Quarterly Financial Report 9M 2026,3,2026-11-12,
